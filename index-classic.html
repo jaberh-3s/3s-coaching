@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3S Coaching &amp; Consulting | Jaber H.</title>
+  <meta name="description" content="3S Coaching & Consulting — helping professionals and leaders build clarity, confidence, and sustainable growth through Service, Systems, and Support." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --ink:       #18140f;
+      --sand:      #f7f2ea;
+      --cream:     #fdfaf5;
+      --gold:      #b5883e;
+      --gold-lt:   #d4ad6a;
+      --warm:      #ede5d8;
+      --muted:     #7b7164;
+      --dark:      #1e1812;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--cream);
+      color: var(--ink);
+      font-family: 'Jost', sans-serif;
+      font-weight: 300;
+      line-height: 1.65;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ─── HERO ─── */
+    .hero {
+      position: relative;
+      background: var(--dark);
+      overflow: hidden;
+      min-height: 88px;
+    }
+
+    .hero-cover {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      object-position: center 60%;
+      display: block;
+      opacity: 0.55;
+    }
+
+    .hero-logo-wrap {
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: var(--cream);
+      border: 3px solid var(--cream);
+      box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .hero-logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    /* ─── NAV ─── */
+    nav {
+      background: var(--dark);
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+      padding: 14px 24px 12px;
+    }
+
+    nav a {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #a09278;
+      transition: color 0.2s;
+    }
+
+    nav a:hover { color: var(--gold-lt); }
+
+    nav a.nav-cta {
+      color: var(--dark);
+      background: var(--gold);
+      padding: 4px 12px;
+      border-radius: 2px;
+      font-size: 10px;
+      letter-spacing: 0.18em;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    nav a.nav-cta:hover { background: var(--gold-lt); color: var(--dark); }
+
+    /* ─── WRAPPER ─── */
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* ─── IDENTITY ─── */
+    .identity {
+      text-align: center;
+      padding: 64px 28px 0;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .identity-eyebrow {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 52px;
+    }
+
+    .identity-name {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(36px, 6vw, 58px);
+      font-weight: 400;
+      line-height: 1.1;
+      margin-top: 12px;
+    }
+
+    .identity-tagline {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: clamp(16px, 2.5vw, 20px);
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    .divider {
+      width: 48px;
+      height: 2px;
+      background: var(--gold);
+      margin: 24px auto;
+    }
+
+    .identity-mission {
+      font-size: 16px;
+      color: #3a3228;
+      max-width: 580px;
+      margin: 0 auto;
+      line-height: 1.8;
+    }
+
+    .identity-mission strong {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* ─── 3S PILLARS ─── */
+    .pillars {
+      display: flex;
+      gap: 1px;
+      background: var(--warm);
+      margin: 48px 0 0;
+      border-top: 1px solid var(--warm);
+    }
+
+    .pillar {
+      flex: 1;
+      background: var(--cream);
+      padding: 28px 24px;
+      text-align: center;
+      transition: background 0.2s;
+    }
+
+    .pillar:hover { background: var(--sand); }
+
+    .pillar-letter {
+      font-family: 'Playfair Display', serif;
+      font-size: 40px;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .pillar-word {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    .pillar-desc {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 8px;
+      line-height: 1.5;
+    }
+
+    /* ─── SECTION ─── */
+    section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--warm);
+      animation: fadeUp 0.6s ease both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(24px, 4vw, 34px);
+      font-weight: 400;
+      line-height: 1.2;
+    }
+
+    .section-title em { font-style: italic; color: var(--gold); }
+
+    /* ─── BIO ─── */
+    .bio-grid {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 48px;
+      align-items: start;
+      margin-top: 36px;
+    }
+
+    .bio-photo {
+      width: 100%;
+      border-radius: 4px;
+      display: block;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    }
+
+    .bio-text p {
+      font-size: 15px;
+      color: #3a3228;
+      line-height: 1.8;
+      margin-bottom: 16px;
+    }
+
+    .bio-text strong { font-weight: 600; color: var(--ink); }
+    .bio-text em { font-style: italic; color: var(--gold); }
+
+    /* ─── CLIENTS COME ─── */
+    .clients-list {
+      margin-top: 20px;
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 24px;
+    }
+
+    .clients-list li {
+      font-size: 15px;
+      color: #3a3228;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .clients-list li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-weight: 500;
+    }
+
+    /* ─── PRINCIPLE QUOTE ─── */
+    .principle {
+      background: var(--dark);
+      color: var(--sand);
+      padding: 52px 40px;
+      margin: 0;
+      border-bottom: none;
+    }
+
+    .principle .wrap {
+      text-align: center;
+    }
+
+    .principle-quote {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(20px, 3.5vw, 28px);
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.5;
+      color: var(--sand);
+    }
+
+    .principle-quote strong {
+      font-weight: 600;
+      color: var(--gold-lt);
+      font-style: normal;
+    }
+
+    .principle-attr {
+      margin-top: 20px;
+      font-size: 12px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* ─── IN ACTION ─── */
+    .action-links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .action-link {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 20px;
+      background: var(--sand);
+      border-left: 3px solid var(--gold);
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink);
+      transition: background 0.2s, border-color 0.2s;
+      text-decoration: none;
+    }
+
+    .action-link:hover {
+      background: var(--warm);
+      border-left-color: var(--gold-lt);
+    }
+
+    .action-link span.emoji { font-size: 18px; flex-shrink: 0; }
+
+    /* ─── TESTIMONIALS CTA ─── */
+    .testimonials-cta {
+      margin-top: 36px;
+      background: var(--sand);
+      border: 1px solid var(--warm);
+      padding: 32px 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .testimonials-cta-text {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-style: italic;
+      color: var(--ink);
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      background: var(--ink);
+      color: var(--cream);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      transition: background 0.2s;
+      text-decoration: none;
+    }
+
+    .btn:hover { background: var(--gold); }
+
+    .btn-gold {
+      background: var(--gold);
+    }
+
+    .btn-gold:hover { background: #9a6e28; }
+
+    /* ─── CONTACT ─── */
+    .contact-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 1px;
+      background: var(--warm);
+      margin-top: 32px;
+    }
+
+    .contact-card {
+      background: var(--cream);
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: background 0.2s;
+      text-decoration: none;
+    }
+
+    .contact-card:hover { background: var(--sand); }
+
+    .contact-icon { font-size: 22px; }
+
+    .contact-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .contact-value {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--gold);
+      word-break: break-word;
+    }
+
+    /* ─── IMAGES PAIR ─── */
+    .image-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 40px;
+    }
+
+    .image-pair img {
+      width: 100%;
+      border-radius: 3px;
+      display: block;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    }
+
+    .image-full {
+      margin-top: 24px;
+      width: 100%;
+      border-radius: 3px;
+      display: block;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.09);
+    }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--dark);
+      color: #5a5248;
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 12px;
+    }
+
+    footer strong { color: var(--gold-lt); font-weight: 500; }
+
+    footer a { color: var(--gold-lt); }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 640px) {
+      .bio-grid { grid-template-columns: 1fr; }
+      .bio-photo { max-width: 240px; margin: 0 auto; }
+      .clients-list { grid-template-columns: 1fr; }
+      .testimonials-cta { flex-direction: column; text-align: center; }
+      .pillars { flex-direction: column; }
+      .image-pair { grid-template-columns: 1fr; }
+      nav { gap: 20px; flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <img class="hero-cover" src="https://www.notion.so/images/page-cover/gradients_3.png" alt="Cover" />
+    <div class="hero-logo-wrap">
+      <img src="3S_Coaching_and_Consulting_Logo.png" alt="3S Coaching & Consulting Logo" />
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#who">Who I Help</a>
+    <a href="#action">In Action</a>
+    <a href="#testimonials">Stories</a>
+    <a href="#connect">Connect</a>
+    <a href="https://tidycal.com/jaberh/network" target="_blank" rel="noopener" class="nav-cta">Book a Call</a>
+  </nav>
+
+  <!-- IDENTITY -->
+  <div class="identity">
+    <p class="identity-eyebrow">3S Coaching &amp; Consulting</p>
+    <h1 class="identity-name">Jaber H.</h1>
+    <p class="identity-tagline">Sustainable Success · Strength · Self-Mastery</p>
+    <div class="divider"></div>
+    <p class="identity-mission">
+      <strong>3S Coaching &amp; Consulting</strong> provides coaching <em>Service</em>, <em>Systems</em>, and <em>Support</em>
+      to help professionals, leaders, and business owners build
+      <strong>clarity, confidence, and sustainable growth</strong>
+      in their personal and professional lives.
+    </p>
+    <!-- 3S PILLARS -->
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pillar-letter">S</div>
+        <div class="pillar-word">Service</div>
+        <div class="pillar-desc">Personalised coaching tailored to your goals and stage</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-letter">S</div>
+        <div class="pillar-word">Systems</div>
+        <div class="pillar-desc">Evidence-based tools and structures that create lasting change</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-letter">S</div>
+        <div class="pillar-word">Support</div>
+        <div class="pillar-desc">Accountability, follow-through, and genuine investment in your growth</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRINCIPLE BANNER -->
+  <section class="principle">
+    <div class="wrap">
+      <p class="principle-quote">
+        What drives me in both technology and coaching is the same principle:
+        <strong>building clarity, resilience, and momentum</strong>
+        so individuals and teams can consistently perform at their best.
+      </p>
+      <p class="principle-attr">— Jaber H., Founder</p>
+    </div>
+  </section>
+
+  <!-- ABOUT / BIO -->
+  <section id="about">
+    <div class="wrap">
+      <p class="section-label">Meet Your Coach</p>
+      <h2 class="section-title">Coach Bio — <em>Jaber H.</em></h2>
+
+      <div class="bio-grid">
+        <div>
+          <img class="bio-photo" src="image.png" alt="Jaber H. — 3S Coaching & Consulting" />
+        </div>
+        <div class="bio-text">
+          <p>
+            Hi, I'm Jaber, the founder of <strong>3S Coaching and Consulting</strong>, where I help
+            high-performing professionals and purpose-driven individuals create
+            <em>Sustainable Success</em> with <em>Strength</em> and <em>Self-Mastery</em>.
+          </p>
+          <p>
+            As a certified business and life coach, I bring a deep passion for
+            <strong>personal development</strong>, <strong>mental fitness</strong>, and <strong>intentional living</strong>.
+            My coaching integrates tools from Positive Intelligence (PQ), high performance coaching,
+            and real-world strategy <strong>to help you unlock clarity, break through inner resistance,
+            and align your goals with what truly matters</strong>.
+          </p>
+          <p>
+            Outside coaching, I've worked as a software release manager and lead mastermind groups
+            and personal growth communities. I understand the demands of high-responsibility roles,
+            and I care deeply about helping people balance achievement with well-being.
+          </p>
+          <p>
+            Together, we'll focus on both mindset and strategy — using evidence-based tools and
+            heartfelt conversation to help you thrive.
+          </p>
+          <a class="btn btn-gold" href="https://tidycal.com/jaberh/network" target="_blank" rel="noopener">
+            Book a Free Discovery Call
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO I HELP -->
+  <section id="who">
+    <div class="wrap">
+      <p class="section-label">Who I Help</p>
+      <h2 class="section-title">Clients often come to me <em>when they're…</em></h2>
+      <ul class="clients-list">
+        <li>Feeling overwhelmed or stuck at a crossroads</li>
+        <li>Seeking clarity and confidence in their next steps</li>
+        <li>Ready to build powerful habits and sustainable systems for success</li>
+        <li>Wanting to show up more fully — in work, relationships, and life</li>
+        <li>Navigating high-responsibility roles and feeling the weight of it</li>
+        <li>Looking for a coach who is both strategic <em>and</em> human</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- IN ACTION -->
+  <section id="action">
+    <div class="wrap">
+      <p class="section-label">Coach Jaber in Action</p>
+      <h2 class="section-title">Where you can <em>see the work</em></h2>
+
+      <div class="action-links">
+        <a class="action-link" href="https://www.linkedin.com/posts/jaberh_from-intention-to-action-heroic-activation-activity-7416670771030188032-Ecuw?utm_source=share&utm_medium=member_desktop&rcm=ACoAAANLdoQBXIWdiQLaXvKCTue3OedRRPPkj8M" target="_blank" rel="noopener">
+          <span class="emoji">🦸🏻</span>
+          <span>Global Heroic Activation Day Workshop — January 2026</span>
+        </a>
+        <a class="action-link" href="https://www.linkedin.com/posts/jaberh_actionforhappiness-volunteering-community-activity-7421680844488151040-zTsf?utm_source=share&utm_medium=member_desktop&rcm=ACoAAANLdoQBXIWdiQLaXvKCTue3OedRRPPkj8M" target="_blank" rel="noopener">
+          <span class="emoji">😊</span>
+          <span>Action for Happiness — Toronto</span>
+        </a>
+      </div>
+
+      <div class="image-pair">
+        <img src="image 1.png" alt="Coach Jaber workshop" />
+        <img src="image 2.png" alt="Coach Jaber in the community" />
+      </div>
+      <img class="image-full" src="image 3.png" alt="3S Coaching event" />
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="wrap">
+      <p class="section-label">Client Stories</p>
+      <h2 class="section-title">What people are <em>saying</em></h2>
+
+      <div class="testimonials-cta">
+        <p class="testimonials-cta-text">"He's as invested in my growth as much as I am — and that's incredibly valuable in a coach."</p>
+        <a class="btn" href="Jaber_testimonials.html">Read All Stories →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONNECT -->
+  <section id="connect" style="border-bottom:none;">
+    <div class="wrap">
+      <p class="section-label">Let's Work Together</p>
+      <h2 class="section-title">Elevate your energy, <em>sharpen your focus</em></h2>
+      <p style="margin-top:16px; font-size:15px; color:#3a3228; max-width:520px;">
+        Ready to create meaningful growth — inside and out? Reach out through any of the channels below.
+      </p>
+
+      <div class="contact-cards">
+        <a class="contact-card" href="https://tidycal.com/jaberh/network" target="_blank" rel="noopener">
+          <span class="contact-icon">🗓️</span>
+          <span class="contact-label">Book a Call</span>
+          <span class="contact-value">tidycal.com/jaberh/network</span>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/jaberh/" target="_blank" rel="noopener">
+          <span class="contact-icon">🦸🏻‍♂️</span>
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">linkedin.com/in/jaberh</span>
+        </a>
+        <a class="contact-card" href="mailto:3sevolve@gmail.com">
+          <span class="contact-icon">📧</span>
+          <span class="contact-label">Email</span>
+          <span class="contact-value">3sevolve@gmail.com</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>3S Coaching &amp; Consulting</strong> &nbsp;·&nbsp; Jaber H. &nbsp;·&nbsp;
+    <a href="mailto:3sevolve@gmail.com">3sevolve@gmail.com</a></p>
+    <p style="margin-top:8px; font-size:11px;">Service · Systems · Support</p>
+  </footer>
+
+</body>
+</html>
